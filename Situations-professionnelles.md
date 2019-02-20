@@ -2,7 +2,7 @@
 
 Premier jet :
 1. trombinoscope de la session idSession
-1. lister les sessions ouvertes -- steph
+1. lister les sessions ouvertes -- **Steph**
 1. lister les qcm par idModule (sujet)
 1. formateur.lister ses evaluations // stagiaire.lister ses evaluations
 1. 	formateur.creer une evaluation
@@ -25,6 +25,6 @@ Premier jet :
 1. s'inscrire, avec confirmation (envoyer un email)
 1. administration.changer état d'une candidature en ajax
 1. formateur.noter les stagiaires avec ajax
-1. formateur.creer un qcm -- abdellah
+1. formateur.creer un qcm -- **Abdellah**
 1. administration.met a jour la feuille de presence d'une seance (ajax)
 1. se connecter
