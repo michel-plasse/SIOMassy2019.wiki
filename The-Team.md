@@ -21,25 +21,33 @@ Il s'agit d'une répartition des tâches sur plusieurs niveaux, à savoir l'enca
 
 ## Tâches de développement ##
 
-Ainsi que de la répartition de l'implémentation des fonctionnalités au travers de binôme, sur méthodes Agile, Scrum :
+Répartition de l'implémentation des fonctionnalités au travers de binôme, sur méthodes Agile, Scrum :
 
-| Fonctionnalité     |  Membres          |
-| :---------------   |---------------:|
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
-| Trombinoscope de la session idSession | Steph |
+| Numéro | Fonctionnalité     | Membres          |
+| :---------------: | :---------------   |---------------:|
+| 1 | Trombinoscope de la session *idSession* | ?? |
+| 2 | Lister les sessions ouvertes          | Steph |
+| 3 | Lister les 'qcm' par **idModule** (sujet) | ??|
+| 4 | **Formateur** - Lister ses évaluations / Stagiaire - lister ses évaluations | ??|
+| 5 | **Formateur** - Créer une évaluation | ??|
+| 6 | **Administration** - Lister candidatures avec filtre | ??|
+| 7 | **Formateur** - Créer un projet multi-équipes | ??|
+| 8 | **Formateur** - Lister ses projets / Stagiaire - lister ses projets | ??|
+| 9 | **Stagiaire** - Créer une équipe et gérer ses membres | ?? |
+| 10 | Lister les résultats des 'qcm' passés par un stagiaire | ?? |
+| 11 | **Administration** - gérer les tuteurs | ?? |
+| 12| Modifier mon profil | ?? |
+| 13 | **Candidat** - Lister ses candidatures (et leur état) | ?? |
+| 14| Donner son avis sur un 'qcm' | ?? |
+| 15| **Administration** - gérer les évènements | ?? |
+| 16| Page d'accueil avec liste des formations | ??|
+| 17| ~ Afficher l'emploi du temps d'une session / d'un formateur | ??|
+| 18| **Stagiaire** Passer le 'qcm' de id 'idQcm' | ??|
+| 19| Réinitialiser son mot de passe (envoyer courriel) | ??|
+| 20| S'inscrire, avec confirmation (envoyer un courriel) | ??|
+| 21| **Administration** changer état d'une candidature en **ajax** | ??|
+| 22| **Formateur** noter les stagiaires avec **ajax** | ??|
+| 23| **Formateur** Créer un 'qcm' | Abdellah  |
+| 24| **Administration** Met a jour la feuille de présence d'une séance **ajax** | ?? |
+| 25| Se connecter | ??|
+
