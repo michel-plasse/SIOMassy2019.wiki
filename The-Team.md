@@ -51,3 +51,6 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 24| **Administration** Met a jour la feuille de présence d'une séance **ajax** | ?? |
 | 25| Se connecter | ??|
 
+
+-----
+*Rédacteur du présent document, responsable github/ProjetE4: Miguel.M*
