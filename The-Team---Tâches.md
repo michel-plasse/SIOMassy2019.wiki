@@ -40,7 +40,7 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 13 | **Candidat** - Lister ses candidatures (et leur état) | Steph - Florian |
 | 14| Donner son avis sur un 'qcm' | Philippe - Ilyes |
 | 15| **Administration** - gérer les évènements | ?? |
-| 16| Page d'accueil avec liste des formations | ??|
+| 16| Page d'accueil avec liste des formations | Blaise|
 | 17| ~ Afficher l'emploi du temps d'une session / d'un formateur | ??|
 | 18| **Stagiaire** Passer le 'qcm' de id 'idQcm' | Steph - Abdellah|
 | 19| Réinitialiser son mot de passe (envoyer courriel) | Blaise - Florian|
