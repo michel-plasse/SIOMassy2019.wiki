@@ -32,9 +32,9 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 5 | **Formateur** - Créer une évaluation | Imed - Thomas |
 | 6 | **Administration** - Lister candidatures avec filtre | ??|
 | 7 | **Formateur** - Créer un projet multi-équipes | ??|
-| 8 | **Formateur** - Lister ses projets / Stagiaire - lister ses projets | Imed - ?? |
+| 8 | **Formateur** - Lister ses projets / Stagiaire - lister ses projets | Imed - Ohtmane |
 | 9 | **Stagiaire** - Créer une équipe et gérer ses membres | Ilyes - Khalil |
-| 10 | Lister les résultats des 'qcm' passés par un stagiaire | Bougary - ?|
+| 10 | Lister les résultats des 'qcm' passés par un stagiaire | Bougary - Khalil|
 | 11 | **Administration** - gérer les tuteurs | ?? |
 | 12| Modifier mon profil | Bougary - Thomas |
 | 13 | **Candidat** - Lister ses candidatures (et leur état) | Steph - Florian |
