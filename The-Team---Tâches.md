@@ -49,7 +49,7 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 22| **Formateur** noter les stagiaires avec **ajax** | Miguel - Othmane |
 | 23| **Formateur** Créer un 'qcm' | Abdellah - Blaise |
 | 24| **Administration** Met a jour la feuille de présence d'une séance **ajax** | ?? |
-| 25| Se connecter | ??|
+| 25| Se connecter | Florian |
 
 
 -----
