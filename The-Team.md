@@ -34,9 +34,9 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 7 | **Formateur** - Créer un projet multi-équipes | ??|
 | 8 | **Formateur** - Lister ses projets / Stagiaire - lister ses projets | ??|
 | 9 | **Stagiaire** - Créer une équipe et gérer ses membres | Ilyes - Khalil |
-| 10 | Lister les résultats des 'qcm' passés par un stagiaire | ?? |
+| 10 | Lister les résultats des 'qcm' passés par un stagiaire | Bougary - ?|
 | 11 | **Administration** - gérer les tuteurs | ?? |
-| 12| Modifier mon profil | ?? |
+| 12| Modifier mon profil | Bougary - ? |
 | 13 | **Candidat** - Lister ses candidatures (et leur état) | Steph - Florian |
 | 14| Donner son avis sur un 'qcm' | Philippe - Ilyes |
 | 15| **Administration** - gérer les évènements | ?? |
