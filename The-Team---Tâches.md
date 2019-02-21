@@ -29,14 +29,14 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 2 | Lister les sessions ouvertes          | ?? |
 | 3 | Lister les 'qcm' par **idModule** (sujet) | ??|
 | 4 | **Formateur** - Lister ses évaluations / Stagiaire - lister ses évaluations | ??|
-| 5 | **Formateur** - Créer une évaluation | Imed - ?? |
+| 5 | **Formateur** - Créer une évaluation | Imed - Thomas |
 | 6 | **Administration** - Lister candidatures avec filtre | ??|
 | 7 | **Formateur** - Créer un projet multi-équipes | ??|
 | 8 | **Formateur** - Lister ses projets / Stagiaire - lister ses projets | Imed - ?? |
 | 9 | **Stagiaire** - Créer une équipe et gérer ses membres | Ilyes - Khalil |
 | 10 | Lister les résultats des 'qcm' passés par un stagiaire | Bougary - ?|
 | 11 | **Administration** - gérer les tuteurs | ?? |
-| 12| Modifier mon profil | Bougary - ? |
+| 12| Modifier mon profil | Bougary - Thomas |
 | 13 | **Candidat** - Lister ses candidatures (et leur état) | Steph - Florian |
 | 14| Donner son avis sur un 'qcm' | Philippe - Ilyes |
 | 15| **Administration** - gérer les évènements | ?? |
