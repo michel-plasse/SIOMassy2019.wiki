@@ -36,5 +36,15 @@ Sont notamment disponible :
  * des aides à l'utilisation de Github et à Git,
  * d'autres sont à venir !
 
+## Utilisation Git avec Eclipse ##
+
+En fonction de votre version de Eclipse (A propos - *Eclipse* - dans *help* sur Window et dans 'Eclipse' sur Mac), recherchez la version de 'EGIT' vous correspondant pour cela rendez-vous [-ici-][1] et rechercher la correspondance dans les tableaux comparatifs présents **2 tableau de comparatif**. 
+
+ * Récupérez y le lien Egit,
+ * Ouvrez votre Eclipse, 
+ * Help -> install new software
+![asdadsa](https://github.com/michel-plasse/SIOMassy2019//tree/miguel/imgs/git_eclipse/image1.png)
+
+
 -----
 *Rédacteur du présent document, responsable Github pour ProjetE4: Miguel.M*
