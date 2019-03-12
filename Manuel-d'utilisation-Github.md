@@ -17,7 +17,7 @@ Petit rappel, la commande permettant de permuter de branche : ```git checkout NO
 Sur Github vous pouvez retrouver le lien https : [SIOMassy2019](https://github.com/michel-plasse/SIOMassy2019.git)
 
 Celui-ci vous permet de vous connecter et retrouver ce dépôt-ci ou que vous soyez.
-Sur votre invite de commande une fois situer dans le répertoire de travail de votre choix vous allez télécharger le dépôt distant dans un nouveau répertoire : 
+Sur votre invite de commande une fois situé dans le répertoire de travail de votre choix vous allez télécharger le dépôt distant dans un nouveau répertoire : 
 
 ``` git clone https://github.com/michel-plasse/SIOMassy2019.git le_nom_du_repertoire ```
 
