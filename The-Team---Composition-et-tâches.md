@@ -28,7 +28,7 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 1 | Trombinoscope de la session *idSession* | ?? |
 | 2 | Lister les sessions ouvertes          | ?? |
 | 3 | Lister les 'qcm' par **idModule** (sujet) | ??|
-| 4 | **Formateur** - Lister ses évaluations / Stagiaire - lister ses évaluations | ??|
+| 4 | **Formateur** - Lister ses évaluations / **Stagiaire** - lister ses évaluations | ??|
 | 5 | **Formateur** - Créer une évaluation | Imed - Thomas |
 | 6 | **Administration** - Lister candidatures avec filtre | ??|
 | 7 | **Formateur** - Créer un projet multi-équipes | ??|
