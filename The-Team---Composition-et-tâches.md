@@ -46,7 +46,7 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 19| Réinitialiser son mot de passe (envoyer courriel) | Blaise - Florian|
 | 20| S'inscrire, avec confirmation (envoyer un courriel) | Philippe - Miguel|
 | 21| **Administration** changer état d'une candidature en **ajax** | Abdellah|
-| 22| **Formateur** noter les stagiaires avec **ajax** | Miguel - Othmane |
+| 22| **Formateur** noter les stagiaires avec **ajax** | Miguel |
 | 23| **Formateur** Créer un 'qcm' | Abdellah - Blaise |
 | 24| **Administration** Met a jour la feuille de présence d'une séance **ajax** | ?? |
 | 25| Se connecter | Florian - Blaise |
