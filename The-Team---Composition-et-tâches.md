@@ -28,7 +28,7 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 1 | Trombinoscope de la session *idSession* | ?? |
 | 2 | Lister les sessions ouvertes          | ?? |
 | 3 | Lister les 'qcm' par **idModule** (sujet) | ??|
-| 4 | **Formateur** - Lister ses évaluations / **Stagiaire** - lister ses évaluations | ??|
+| 4 | **Formateur** - Lister ses évaluations | Miguel |
 | 5 | **Formateur** - Créer une évaluation | Imed - Thomas |
 | 6 | **Administration** - Lister candidatures avec filtre | ??|
 | 7 | **Formateur** - Créer un projet multi-équipes | ??|
@@ -38,18 +38,20 @@ Répartition de l'implémentation des fonctionnalités au travers de binôme, su
 | 11 | **Administration** - gérer les tuteurs | ?? |
 | 12| Modifier mon profil | Bougary - Thomas |
 | 13 | **Candidat** - Lister ses candidatures (et leur état) | Steph - Florian |
-| 14| Donner son avis sur un 'qcm' | Philippe - Ilyes |
-| 15| **Administration** - gérer les évènements | ?? |
-| 16| Page d'accueil avec liste des formations | Blaise|
-| 17| ~ Afficher l'emploi du temps d'une session / d'un formateur | ??|
-| 18| **Stagiaire** Passer le 'qcm' de id 'idQcm' | Steph - Abdellah|
-| 19| Réinitialiser son mot de passe (envoyer courriel) | Blaise - Florian|
-| 20| S'inscrire, avec confirmation (envoyer un courriel) | Philippe - Miguel|
-| 21| **Administration** changer état d'une candidature en **ajax** | Abdellah|
-| 22| **Formateur** noter les stagiaires avec **ajax** | Miguel |
-| 23| **Formateur** Créer un 'qcm' | Abdellah - Blaise |
-| 24| **Administration** Met a jour la feuille de présence d'une séance **ajax** | ?? |
-| 25| Se connecter | Florian - Blaise |
+| 14 | Donner son avis sur un 'qcm' | Philippe - Ilyes |
+| 15 | **Administration** - gérer les évènements | ?? |
+| 16 | Page d'accueil avec liste des formations | Blaise|
+| 17 | ~ Afficher l'emploi du temps d'une session / d'un formateur | ??|
+| 18 | **Stagiaire** Passer le 'qcm' de id 'idQcm' | Steph - Abdellah|
+| 19 | Réinitialiser son mot de passe (envoyer courriel) | Blaise - Florian|
+| 20 | S'inscrire, avec confirmation (envoyer un courriel) | Philippe - Miguel|
+| 21 | **Administration** changer état d'une candidature en **ajax** | Abdellah|
+| 22 | **Formateur** noter les stagiaires avec **ajax** | Miguel |
+| 23 | **Formateur** Créer un 'qcm' | Abdellah - Blaise |
+| 24 | **Administration** Met a jour la feuille de présence d'une séance **ajax** | ?? |
+| 25 | Se connecter | Florian - Blaise |
+| 26 | **Stagiaire** - lister ses évaluations | ?? |
+
 
 
 -----
